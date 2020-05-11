@@ -5,7 +5,7 @@
    II. 
    III. 
 
-2. Concept
+2. [Concept](https://github.com/MissDIFRNCE/dating-app/wiki/2.-Concept)
    I. 
    II. 
    III. 
