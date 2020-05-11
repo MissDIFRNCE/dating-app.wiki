@@ -1,0 +1,28 @@
+0. [Home](https://github.com/MissDIFRNCE/dating-app/wiki)
+1. 
+   I. 
+   II. 
+   III. 
+
+2. Concept
+   I. 
+   II. 
+   III. 
+
+3. Design
+   I. 
+   II. 
+   III. 
+
+4. Tech-pack
+   I. 
+   II. 
+   III. 
+
+
+----------------------------
+
+0. Title
+   I. First subject
+   II. Second subject
+      A. Sub-subject
