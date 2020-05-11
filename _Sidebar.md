@@ -1,5 +1,6 @@
 0. [Home](https://github.com/MissDIFRNCE/dating-app/wiki)
-1. 
+
+1. [Research](https://github.com/MissDIFRNCE/dating-app/wiki/1.-Research)
    I. 
    II. 
    III. 
