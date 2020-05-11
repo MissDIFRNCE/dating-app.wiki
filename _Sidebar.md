@@ -10,7 +10,7 @@
    II. 
    III. 
 
-3. Design
+3. [Design](https://github.com/MissDIFRNCE/dating-app/wiki/3.-Design)
    I. 
    II. 
    III. 
