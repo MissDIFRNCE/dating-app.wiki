@@ -1,9 +1,9 @@
 0. [Home](https://github.com/MissDIFRNCE/dating-app/wiki)
 
 1. [Research](https://github.com/MissDIFRNCE/dating-app/wiki/1.-Research)
-   I. [First Ideas](https://github.com/MissDIFRNCE/dating-app/wiki/1.-Research#i-first-ideas-brain-farts)
-   II. 
-   III. 
+   * I. [First Ideas](https://github.com/MissDIFRNCE/dating-app/wiki/1.-Research#i-first-ideas-brain-farts)
+   * II. 
+   * III. 
 
 2. [Concept](https://github.com/MissDIFRNCE/dating-app/wiki/2.-Concept)
    I. 
